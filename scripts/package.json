@@ -1,0 +1,13 @@
+{
+  "name": "career-twin-seed-script",
+  "version": "1.0.0",
+  "description": "CareerTwin local Firestore validation",
+  "scripts": {
+    "test": "node firestore-tests/validate.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "firebase-admin": "^12.7.0"
+  },
+  "private": true
+}

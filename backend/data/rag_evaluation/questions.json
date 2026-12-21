@@ -1,0 +1,37 @@
+[
+  {
+    "id": "q1",
+    "question": "What skills are required for a Data Scientist role?",
+    "expected_career": "Data Scientist",
+    "expected_keywords": ["Python", "SQL", "Pandas", "Scikit-Learn", "Statistics", "Machine Learning"],
+    "expected_sources": ["data_scientist"]
+  },
+  {
+    "id": "q2",
+    "question": "What should I learn before taking up Docker?",
+    "expected_career": "DevOps Engineer",
+    "expected_keywords": ["Linux"],
+    "expected_sources": ["prerequisites.json"]
+  },
+  {
+    "id": "q3",
+    "question": "Which web role combines user interfaces, backend APIs and databases?",
+    "expected_career": "Full Stack Developer",
+    "expected_keywords": ["React", "Node.js", "REST APIs", "SQL"],
+    "expected_sources": ["full_stack_developer"]
+  },
+  {
+    "id": "q4",
+    "question": "What skills does a Cloud Engineer need?",
+    "expected_career": "Cloud Engineer",
+    "expected_keywords": ["AWS", "Linux", "Networking"],
+    "expected_sources": ["cloud_engineer"]
+  },
+  {
+    "id": "q5",
+    "question": "Which career focuses on ETL pipelines and data warehouses?",
+    "expected_career": "Data Engineer",
+    "expected_keywords": ["Python", "SQL", "ETL"],
+    "expected_sources": ["data_engineer"]
+  }
+]

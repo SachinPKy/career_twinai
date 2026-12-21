@@ -1,0 +1,42 @@
+Asha Example
+Kochi, Kerala | asha@example.org | +1 202 555 0146
+https://github.com/careertwin-example-student | https://www.linkedin.com/in/careertwin-example-student
+
+Professional Summary
+Aspiring Data Analyst studying how students use their college library.
+
+Education
+Example Engineering College | 2023-2027
+B.Tech in Computer Science and Engineering | CGPA 8.45/10 | Semester 6
+
+Technical Skills
+Languages: Python, SQL, JavaScript
+Tools: Git, Excel
+
+Projects
+Library Dashboard
+Tech Stack: Python, SQL, Pandas
+Built a dashboard to compare loans and returns by month.
+https://example.org/library
+
+Internships
+Analytics Intern | Example Labs | May 2025 - June 2025
+Semester 4
+Duration: 6 weeks
+Created SQL views and checked weekly reports.
+
+Certifications
+Data Visualisation | Example Academy | 2025-08-10
+https://example.org/certificates/sample
+
+Workshops
+Accessible Web Design | Example Engineering College | 18 September 2025
+Duration: 1 day
+Semester 5
+Used HTML and CSS to build an accessible form.
+
+Languages
+Malayalam, English
+
+Achievements
+Won a student data storytelling challenge.

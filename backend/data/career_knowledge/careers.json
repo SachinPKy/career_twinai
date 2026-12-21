@@ -1,0 +1,222 @@
+[
+  {
+    "id": "full_stack_developer",
+    "title": "Full Stack Developer",
+    "category": "Software Engineering",
+    "description": "Designs and builds complete web applications across frontend UI, backend APIs, and database layers.",
+    "required_skills": ["JavaScript", "React", "Node.js", "SQL", "Git", "REST APIs", "HTML", "CSS"],
+    "optional_skills": ["Docker", "TypeScript", "Next.js", "GraphQL"],
+    "difficulty": "Intermediate",
+    "market_demand": "Very High",
+    "typical_salary": "₹8 - 20 LPA"
+  },
+  {
+    "id": "frontend_developer",
+    "title": "Frontend Developer",
+    "category": "Web Development",
+    "description": "Specializes in client-side user interfaces, state management, and web performance optimization.",
+    "required_skills": ["JavaScript", "React", "HTML", "CSS", "TypeScript", "Git"],
+    "optional_skills": ["Redux", "TailwindCSS", "Next.js", "Figma"],
+    "difficulty": "Beginner-Intermediate",
+    "market_demand": "High",
+    "typical_salary": "₹6 - 15 LPA"
+  },
+  {
+    "id": "backend_developer",
+    "title": "Backend Developer",
+    "category": "Software Engineering",
+    "description": "Engineers scalable server-side logic, database schemas, microservices, and secure REST/gRPC APIs.",
+    "required_skills": ["Node.js", "Java", "Python", "SQL", "Databases", "REST APIs", "Git"],
+    "optional_skills": ["Docker", "Redis", "Kafka", "PostgreSQL"],
+    "difficulty": "Intermediate",
+    "market_demand": "Very High",
+    "typical_salary": "₹8 - 22 LPA"
+  },
+  {
+    "id": "software_engineer",
+    "title": "Software Engineer",
+    "category": "Software Engineering",
+    "description": "Applies computer science fundamentals, data structures, algorithms, and system design to construct enterprise software.",
+    "required_skills": ["Data Structures", "Java", "C++", "SQL", "Git", "Logic Building", "OOP"],
+    "optional_skills": ["System Design", "Linux", "CI/CD"],
+    "difficulty": "Intermediate",
+    "market_demand": "Very High",
+    "typical_salary": "₹9 - 24 LPA"
+  },
+  {
+    "id": "data_analyst",
+    "title": "Data Analyst",
+    "category": "Data & Analytics",
+    "description": "Extracts, cleans, and analyzes structured datasets to generate executive business dashboards and statistical insights.",
+    "required_skills": ["Python", "SQL", "Power BI", "Excel", "Statistics", "Pandas"],
+    "optional_skills": ["Tableau", "R", "Data Visualization"],
+    "difficulty": "Beginner-Intermediate",
+    "market_demand": "High",
+    "typical_salary": "₹6 - 16 LPA"
+  },
+  {
+    "id": "data_scientist",
+    "title": "Data Scientist",
+    "category": "Data & Analytics",
+    "description": "Builds statistical models, machine learning pipelines, and experimental frameworks to solve business problems.",
+    "required_skills": ["Python", "SQL", "Pandas", "Scikit-Learn", "Statistics", "Machine Learning"],
+    "optional_skills": ["PyTorch", "Deep Learning", "Spark", "A/B Testing"],
+    "difficulty": "Advanced",
+    "market_demand": "High",
+    "typical_salary": "₹12 - 28 LPA"
+  },
+  {
+    "id": "machine_learning_engineer",
+    "title": "Machine Learning Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Trains, evaluates, optimizes, and deploys machine learning models into low-latency production pipelines.",
+    "required_skills": ["Python", "TensorFlow", "Scikit-Learn", "SQL", "Data Processing", "Machine Learning"],
+    "optional_skills": ["PyTorch", "Docker", "MLOps", "ONNX"],
+    "difficulty": "Advanced",
+    "market_demand": "Critical",
+    "typical_salary": "₹14 - 30 LPA"
+  },
+  {
+    "id": "ai_engineer",
+    "title": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Integrates Generative AI, LLMs, Vector Databases, RAG pipelines, and agentic workflows into production applications.",
+    "required_skills": ["Python", "LLMs", "RAG", "Vector Databases", "Prompt Engineering", "REST APIs"],
+    "optional_skills": ["LangChain", "LlamaIndex", "Fine-Tuning", "PyTorch"],
+    "difficulty": "Advanced",
+    "market_demand": "Critical",
+    "typical_salary": "₹15 - 35 LPA"
+  },
+  {
+    "id": "cloud_engineer",
+    "title": "Cloud Engineer",
+    "category": "Cloud Computing",
+    "description": "Architects and maintains secure, high-availability cloud infrastructure on platforms like AWS, GCP, or Azure.",
+    "required_skills": ["AWS", "Linux", "Networking", "Docker", "Git"],
+    "optional_skills": ["Terraform", "Kubernetes", "Azure", "Cloud Security"],
+    "difficulty": "Intermediate",
+    "market_demand": "Very High",
+    "typical_salary": "₹9 - 22 LPA"
+  },
+  {
+    "id": "devops_engineer",
+    "title": "DevOps Engineer",
+    "category": "Cloud Computing",
+    "description": "Automates continuous integration and deployment (CI/CD), infrastructure as code, and cluster orchestration.",
+    "required_skills": ["Docker", "Linux", "AWS", "CI/CD", "Git", "Shell Scripting"],
+    "optional_skills": ["Kubernetes", "Ansible", "Prometheus", "Terraform"],
+    "difficulty": "Intermediate-Advanced",
+    "market_demand": "High",
+    "typical_salary": "₹10 - 25 LPA"
+  },
+  {
+    "id": "cybersecurity_engineer",
+    "title": "Cybersecurity Engineer",
+    "category": "Security",
+    "description": "Performs vulnerability assessments, penetration testing, network packet analysis, and security hardening.",
+    "required_skills": ["Linux", "Networking", "Ethical Hacking", "Wireshark", "Python"],
+    "optional_skills": ["Metasploit", "OWASP", "SIEM", "Cryptography"],
+    "difficulty": "Intermediate-Advanced",
+    "market_demand": "High",
+    "typical_salary": "₹9 - 24 LPA"
+  },
+  {
+    "id": "mobile_developer",
+    "title": "Mobile Developer",
+    "category": "Mobile Development",
+    "description": "Builds high-performance native or cross-platform mobile apps for iOS and Android.",
+    "required_skills": ["Flutter", "Dart", "REST APIs", "Git", "Firebase"],
+    "optional_skills": ["React Native", "Kotlin", "Swift", "State Management"],
+    "difficulty": "Intermediate",
+    "market_demand": "High",
+    "typical_salary": "₹7 - 18 LPA"
+  },
+  {
+    "id": "ui_ux_designer",
+    "title": "UI/UX Designer",
+    "category": "Design & Product",
+    "description": "Creates wireframes, interactive prototypes, user journeys, and design systems for web and mobile products.",
+    "required_skills": ["Figma", "User Research", "Wireframing", "Prototyping", "HTML", "CSS"],
+    "optional_skills": ["Design Systems", "Usability Testing", "Adobe XD"],
+    "difficulty": "Beginner-Intermediate",
+    "market_demand": "High",
+    "typical_salary": "₹6 - 16 LPA"
+  },
+  {
+    "id": "database_administrator",
+    "title": "Database Administrator",
+    "category": "Infrastructure",
+    "description": "Manages enterprise database performance, indexing, query optimization, backup strategies, and replication.",
+    "required_skills": ["SQL", "Databases", "Linux", "PostgreSQL", "Data Security"],
+    "optional_skills": ["MongoDB", "Redis", "Database Tuning", "Backup Recovery"],
+    "difficulty": "Intermediate",
+    "market_demand": "Moderate-High",
+    "typical_salary": "₹8 - 20 LPA"
+  },
+  {
+    "id": "business_analyst",
+    "title": "Business Analyst",
+    "category": "Product & Management",
+    "description": "Bridges the gap between business stakeholders and technical development teams using data requirements.",
+    "required_skills": ["SQL", "Excel", "Power BI", "Requirement Gathering", "Documentation"],
+    "optional_skills": ["JIRA", "Agile", "UML", "Process Modeling"],
+    "difficulty": "Beginner-Intermediate",
+    "market_demand": "High",
+    "typical_salary": "₹7 - 17 LPA"
+  },
+  {
+    "id": "qa_engineer",
+    "title": "QA Engineer",
+    "category": "Quality Assurance",
+    "description": "Designs test suites, executes manual test cases, and ensures software defect tracking across release cycles.",
+    "required_skills": ["Software Testing", "Test Planning", "Bug Tracking", "SQL", "Git"],
+    "optional_skills": ["Postman", "Agile", "JIRA"],
+    "difficulty": "Beginner",
+    "market_demand": "Moderate-High",
+    "typical_salary": "₹5 - 12 LPA"
+  },
+  {
+    "id": "automation_test_engineer",
+    "title": "Automation Test Engineer",
+    "category": "Quality Assurance",
+    "description": "Writes automated test scripts for end-to-end UI, API, and performance testing.",
+    "required_skills": ["Python", "Java", "Selenium", "Software Testing", "Git"],
+    "optional_skills": ["Cypress", "Appium", "CI/CD", "Postman"],
+    "difficulty": "Intermediate",
+    "market_demand": "High",
+    "typical_salary": "₹7 - 18 LPA"
+  },
+  {
+    "id": "mlops_engineer",
+    "title": "MLOps Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Automates machine learning model training, experiment tracking, feature stores, and model monitoring.",
+    "required_skills": ["Python", "Docker", "Machine Learning", "Kubernetes", "AWS", "CI/CD"],
+    "optional_skills": ["MLflow", "Kubeflow", "DVC", "Terraform"],
+    "difficulty": "Advanced",
+    "market_demand": "Critical",
+    "typical_salary": "₹15 - 32 LPA"
+  },
+  {
+    "id": "data_engineer",
+    "title": "Data Engineer",
+    "category": "Data & Analytics",
+    "description": "Designs and builds scalable ETL data pipelines, data warehouses, and streaming infrastructure.",
+    "required_skills": ["Python", "SQL", "Databases", "Spark", "Linux", "Git"],
+    "optional_skills": ["Airflow", "Kafka", "Snowflake", "Databricks"],
+    "difficulty": "Intermediate-Advanced",
+    "market_demand": "Very High",
+    "typical_salary": "₹10 - 26 LPA"
+  },
+  {
+    "id": "cloud_architect",
+    "title": "Cloud Architect",
+    "category": "Cloud Computing",
+    "description": "Designs enterprise-grade cloud architecture, multi-region resilience, governance, and cost optimization.",
+    "required_skills": ["AWS", "Cloud Computing", "Linux", "Docker", "Kubernetes", "System Design"],
+    "optional_skills": ["Multi-Cloud", "Terraform", "Enterprise Security"],
+    "difficulty": "Advanced",
+    "market_demand": "Critical",
+    "typical_salary": "₹20 - 45 LPA"
+  }
+]
